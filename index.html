@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mensagem de Deus Para Você</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #243168, #46226a);
+    color: white;
+    text-align: center;
+    padding: 50px;
+    min-height: 100vh;
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+button{
+    width: 70px;
+    height: 70px;
+    font-size: 24px;
+    border: none;
+    border-radius: 50%;
+    margin: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    transform: scale(1.1);
+}
+
+#resultado{
+    display: none;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    font-size: 20px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>✨ Deus tem uma mensagem para você ✨</h1>
+
+<p>Escolha um número de 1 a 6:</p>
+
+<button onclick="mostrar(1)">1</button>
+<button onclick="mostrar(2)">2</button>
+<button onclick="mostrar(3)">3</button>
+<button onclick="mostrar(4)">4</button>
+<button onclick="mostrar(5)">5</button>
+<button onclick="mostrar(6)">6</button>
+
+<div id="resultado"></div>
+
+<script>
+function mostrar(numero){
+
+const mensagens = {
+1: "<b>🙏 Jeremias 29:11 — Porque eu bem sei os pensamentos que tenho a vosso respeito, diz o Senhor.</b>",
+2: "<b>❤️ Romanos 8:31 — Se Deus é por nós, quem será contra nós?<b/>",
+3: "<b>✨ Salmos 37:5 — Entrega o teu caminho ao Senhor; confia nele, e ele tudo fará.</b>",
+4: "<b>🕊️ Isaías 41:10 — Não temas, porque eu sou contigo.</b>",
+5: "<b>💪 Filipenses 4:13 — Tudo posso naquele que me fortalece.<b/>",
+6: "<b>🙌 Salmos 46:1 - Deus é o nosso refúgio e a nossa fortaleza, auxílio sempre presente na adversidade.<b/>",
+};
+
+document.getElementById("resultado").style.display = "block";
+document.getElementById("resultado").innerHTML = mensagens[numero];
+
+}
+</script>
+
+</body>
+</html>
